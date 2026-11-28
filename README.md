@@ -8,6 +8,7 @@
 - Deep Learning
 - Natural Language Processing
 - Computer Vision
+- AI Agents
 
 <br>
 
